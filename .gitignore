@@ -1,0 +1,15 @@
+# Ignore real authentication logs
+*.log
+
+# Keep sample logs for testing
+!sample_auth.log
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Environment variables
+.env
